@@ -1,0 +1,18 @@
+<section class="text-center  mt-10
+">
+
+@if(countryResource.error()){
+    <not-found></not-found>
+}
+
+@if (countryResource.isLoading()) {
+    <h1 class="text-xl  text-center">Searching.. </h1>
+}
+
+
+@if(countryResource.hasValue()){
+<country-information  [country]="countryResource.value()!"/>
+}
+
+</section>
+

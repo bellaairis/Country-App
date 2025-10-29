@@ -1,0 +1,66 @@
+<section class="mx-10">
+<div class="stats shadow">
+  <div class="stat">
+    <div class="stat-figure text-primary">
+      <svg
+        xmlns="http://www.w3.org/2000/svg"
+        fill="none"
+        viewBox="0 0 24 24"
+        class="inline-block h-8 w-8 stroke-current"
+      >
+        
+      </svg>
+    </div>
+    <div class="stat-title text-primary-content">Poblation</div>
+    <div class="stat-value">{{country().population | number}}</div>
+    <div class="stat-desc text-primary-content">Jan 1st - Feb 1st</div>
+  </div>
+
+  <div class="stat">
+    <div class="stat-figure text-primary">
+      <svg
+        xmlns="http://www.w3.org/2000/svg"
+        fill="none"
+        viewBox="0 0 24 24"
+        class="inline-block h-8 w-8 stroke-current"
+      >
+        
+      </svg>
+    </div>
+    <div class="stat-title ">name</div>
+    <div class="stat-value text-primary">{{country().name}}</div>
+    <div class="stat-desc text-primary-content">Capital: {{country().capital}}</div>
+  </div>
+
+  <div class="stat">
+    <div class="stat-figure text-primary">
+      <svg
+        xmlns="http://www.w3.org/2000/svg"
+        fill="none"
+        viewBox="0 0 24 24"
+        class="inline-block h-8 w-8 stroke-current"
+      >
+        
+      </svg>
+    </div>
+    <div class="stat-title text-primary-content ">Continent</div>
+    <div class="stat-value">{{country().region}}</div>
+    <div class="stat-desc text-primary-content">{{country().subregion}}</div>
+  </div>
+</div>
+
+<!-- Bandera -->
+
+<div class="card max-w-3xl card-side mt-10 mb-10">
+  <figure><img [src]="country().flagSvg" [alt]="country().name"/></figure>
+  <div class="card-body">
+    <h2 class="card-title ">Bandera Nacional</h2>
+   
+    <div class="card-actions justify-center">
+    
+    </div>
+  </div>
+</div>
+
+
+</section>
